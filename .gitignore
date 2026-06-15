@@ -1,0 +1,11 @@
+/build/
+/debug.keystore
+*.idsig
+*.class
+*.jar
+*.apk
+!/releases/
+!/releases/*.apk
+.gradle/
+.idea/
+local.properties
